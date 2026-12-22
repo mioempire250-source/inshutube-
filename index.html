@@ -1,1 +1,55 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>INSHUTUBE</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101114;color:white;font-family:Arial,sans-serif}
+header{padding:16px;display:flex;align-items:center;justify-content:space-between;background:#191a1f;position:sticky;top:0}
+.logo{font-size:25px;font-weight:bold;color:#ff3333}
+.search{margin:15px;padding:12px;border-radius:25px;background:#292a30;color:#aaa}
+nav{display:flex;gap:10px;overflow:auto;padding:12px}
+nav span{background:#303138;padding:9px 16px;border-radius:20px;white-space:nowrap}
+h3{padding-left:15px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px}
+.video{background:#202127;border-radius:10px;overflow:hidden}
+.thumb{height:110px;background:linear-gradient(135deg,#292b43,#a52a2a);display:flex;align-items:center;justify-content:center;font-size:35px}
+.info{padding:10px;font-size:14px}
+small{color:#aaa}
+button{background:#ff3333;color:white;border:0;padding:12px 18px;border-radius:8px}
+footer{position:fixed;bottom:0;background:#191a1f;width:100%;display:flex;justify-content:space-around;padding:15px 4px}
+main{padding-bottom:75px}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">▶ INSHUTUBE</div>
+<div>👤</div>
+</header>
+<div class="search">🔍 Search videos...</div>
+<nav>
+<span>All</span><span>Music</span><span>News</span>
+<span>Sports</span><span>Gospel</span><span>Podcasts</span>
+</nav>
+<main>
+<h3>Explore Videos</h3>
+<div class="grid">
+<div class="video"><div class="thumb">▶</div><div class="info">African Music<br><small>INSHUTUBE</small></div></div>
+<div class="video"><div class="thumb">⚽</div><div class="info">Football News<br><small>INSHUTUBE</small></div></div>
+<div class="video"><div class="thumb">🎤</div><div class="info">Podcasts<br><small>INSHUTUBE</small></div></div>
+<div class="video"><div class="thumb">🙏</div><div class="info">Gospel Music<br><small>INSHUTUBE</small></div></div>
+</div>
+<center><p>Welcome to INSHUTUBE</p>
+<button onclick="alert('Video upload will be activated soon!')">＋ Upload Video</button>
+</center>
+</main>
+<footer>
+<span>🏠 Home</span><span>🔥 Explore</span>
+<span>＋ Upload</span><span>👤 Profile</span>
+</footer>
+</body>
+</html>
